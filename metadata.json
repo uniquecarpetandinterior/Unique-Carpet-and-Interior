@@ -1,0 +1,6 @@
+{
+  "name": "Unique Carpet & Interior",
+  "description": "Premium carpets, rugs, curtains, wooden flooring, vinyl flooring, and interior design solutions in Lahore, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
